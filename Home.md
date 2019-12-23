@@ -6,4 +6,16 @@
 5. Softskill check - Get straight to the point and avoid conducting a deep psychological survey. Check following
    Ability to learn, Communication, Critical thinking, Leadership, Problem(conflict) solving,Reliability and team work, 
    Stress resistance
-6. https://codeshare.io/,,http://collabedit.com/, https://dotnetfiddle.net/, https://draw.io, https://awwapp.com
+6. https://codeshare.io/,
+   http://collabedit.com/,
+   https://dotnetfiddle.net/,
+    https://draw.io,
+   https://awwapp.com
+7. Following has to check in interview
+   Seniority level 
+   Platform core knowledge (i.e. Java, .NET, etc.)
+   Coding skills
+   Algorithmic skills
+   Framework skills
+   Troubleshooting
+   Soft skills and personal motivation
